@@ -74,10 +74,10 @@ API tersedia di `http://localhost:3000/api/...`
 ![Statistics](screenshots/statistik.png)
 
 ### 7. Mobile Responsive View
-![Mobile View](screenshots/mobile_view.png)
+![Mobile View](screenshots/mobile_view.jpeg)
 
 ### 8. Export/Download Data
-![Export Data](screenshots/11_export_data.png)
+![Export Data](screenshots/export_data.png)
 
 ---
 
