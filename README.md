@@ -62,7 +62,7 @@ API tersedia di `http://localhost:3000/api/...`
 ![Homepage](screenshots/home.png)
 
 ### 3. Dashboard - Analitics data
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/dasboard.png)
 
 ### 4. Result Search - Hasil Pencarian
 ![Search Result](screenshots/result_search.png)
